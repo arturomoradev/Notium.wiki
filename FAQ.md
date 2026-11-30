@@ -1,3 +1,5 @@
+**English** | [Español](Preguntas-frecuentes)
+
 # FAQ
 
 **Where are my notes stored?**

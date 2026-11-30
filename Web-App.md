@@ -1,3 +1,5 @@
+**English** | [Español](Aplicación-web)
+
 # Web App
 
 Notium Web is the same interface running in a browser, with nothing to install. It talks to your [[Cloud Sync]] server as one more device: edits made on the web reach your PC and phone on their next sync.

@@ -1,3 +1,5 @@
+**English** | [Español](Ajustes)
+
 # Settings
 
 Open **Settings** from the ribbon (desktop) or the menu (mobile). The search box at the top filters every option.

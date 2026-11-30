@@ -1,3 +1,5 @@
+**English** | [Español](Instalación)
+
 # Installation
 
 Download the latest version from the [Releases page](https://github.com/arturomoradev/notium/releases/latest).

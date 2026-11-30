@@ -1,3 +1,5 @@
+**English** | [Español](Primeros-pasos)
+
 # Getting Started
 
 ## 1. Create a vault

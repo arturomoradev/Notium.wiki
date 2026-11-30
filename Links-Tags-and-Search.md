@@ -1,3 +1,5 @@
+**English** | [Español](Enlaces-etiquetas-y-búsqueda)
+
 # Links, Tags and Search
 
 ## Wikilinks

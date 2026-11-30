@@ -1,3 +1,5 @@
+**English** | [Español](Sincronización-en-la-nube)
+
 # Cloud Sync
 
 Sync is optional. When on, your PC, phone and the [[Web App]] stay in step through a small server **you deploy to your own Cloudflare account** (the free tier is enough). Nobody else hosts your notes.

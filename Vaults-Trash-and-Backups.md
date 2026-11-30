@@ -1,3 +1,5 @@
+**English** | [Español](Vaults-papelera-y-copias-de-seguridad)
+
 # Vaults, Trash and Backups
 
 ## Multiple vaults

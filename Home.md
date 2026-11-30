@@ -1,3 +1,5 @@
+**English** | [Español](Inicio)
+
 # Notium Wiki
 
 **Notium** is a local-first Markdown notes app. Your notes are plain `.md` files in a folder you own, linked together with `[[wikilinks]]`, searchable instantly, and optionally synced between your PC, phone and the browser through a sync server you host yourself on Cloudflare.

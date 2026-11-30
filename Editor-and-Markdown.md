@@ -1,3 +1,5 @@
+**English** | [Español](Editor-y-Markdown)
+
 # Editor and Markdown
 
 Notium's editor is built on CodeMirror 6 and follows the Obsidian flavour of Markdown.

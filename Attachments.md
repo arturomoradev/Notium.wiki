@@ -1,3 +1,5 @@
+**English** | [Español](Adjuntos)
+
 # Attachments
 
 Images, PDFs and other files live in the vault's `attachments/` folder and are referenced with `![[file.png]]`.
